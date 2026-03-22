@@ -41,6 +41,43 @@ See [INSTALL.md](./INSTALL.md) for full setup instructions.
 
 ---
 
+## Sample Output
+
+Every command in this pack produces ready-to-use copy. Here's what `/launch:landing` generates for a fictional product called **FormForge** (a $49 form builder for Notion users):
+
+```
+SECTION 1: HEADLINE + SUBHEADLINE
+
+  Turn Notion Into Your Form Backend
+
+  Build branded forms that send responses straight to your Notion
+  databases. No Zapier. No spreadsheet imports. No copy-paste.
+
+SECTION 2: HERO DESCRIPTION
+
+  You already run your business in Notion. Your CRM is there. Your
+  project tracker is there. Your client intake process is there. But
+  every time someone fills out a form, the data lands in Typeform or
+  Google Forms — and you spend 15 minutes moving it where it actually
+  belongs.
+
+  FormForge connects your forms directly to Notion. Responses show up
+  as database entries, with the right properties, in the right tables,
+  the moment someone hits submit...
+```
+
+Full output for all 5 top commands (landing page, email sequence, social posts, pricing strategy, legal docs) is in the [`examples/`](./examples/) directory:
+
+| Example | Command | What You Get |
+|---------|---------|-------------|
+| [Landing page copy](./examples/launch-landing-output.md) | `/launch:landing` | 6-section landing page with headline, hero, features, social proof, pricing block, CTA |
+| [5-email launch sequence](./examples/launch-email-seq-output.md) | `/launch:email-sequence` | 5 emails over 7 days with subject lines, preview text, and full body copy |
+| [Social media launch kit](./examples/launch-social-output.md) | `/launch:social` | LinkedIn post, 10-tweet thread, 3 follow-up posts, hashtag strategy |
+| [Pricing strategy](./examples/launch-pricing-output.md) | `/launch:pricing` | Strategy recommendation, 3-tier table, anchoring tactics, common mistakes |
+| [Privacy + Terms stubs](./examples/saas-legal-output.md) | `/saas:legal` | Privacy Policy, Terms of Service, Cookie Policy — GDPR/CCPA structured |
+
+---
+
 ## Who This Is For
 
 Solo founders, indie builders, and solopreneurs using Claude Code who are:
